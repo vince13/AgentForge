@@ -1,0 +1,15 @@
+# Use this .gitignore in the PUBLIC repo (AgentForge). Copy to repo root as .gitignore
+
+.env
+.env.local
+__pycache__/
+*.py[cod]
+*.pyc
+dist/
+build/
+*.egg-info/
+.eggs/
+.venv
+venv
+.DS_Store
+*.log
